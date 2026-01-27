@@ -12,6 +12,9 @@ return {
 	},
 
 	{
+		'tpope/vim-fugitive'
+	},
+	{
 		"christoomey/vim-tmux-navigator",
 		lazy = false
 	},
@@ -29,5 +32,6 @@ return {
 				{ name = "work", path = "$workObs" },
 			},
 		}
-	}
+	},
+
 }
